@@ -22,4 +22,4 @@ Este es el repositorio del sitio web de **TechSolutions**, una empresa dedicada 
 ## 📦 Cómo usar este proyecto
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/TU_USUARIO/TU_REPO.git
+   git clone https://github.com/mascosharon/ProyectoFrontend2025.git
