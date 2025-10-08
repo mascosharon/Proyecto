@@ -86,7 +86,6 @@
 	  </div>
 	</footer>
 
-	<!-- Script de Lucide (añádelo antes de cerrar </body>) -->
 	<script src="https://unpkg.com/lucide@latest"></script>
 	<script>
 	  lucide.createIcons();
@@ -199,7 +198,6 @@
 	  </div>
 	</footer>
 
-	<!-- Script de Lucide (añádelo antes de cerrar </body>) -->
 	<script src="https://unpkg.com/lucide@latest"></script>
 	<script>
 	  lucide.createIcons();
@@ -283,7 +281,6 @@
 	  </div>
 	</footer>
 
-	<!-- Script de Lucide (añádelo antes de cerrar </body>) -->
 	<script src="https://unpkg.com/lucide@latest"></script>
 	<script>
 	  lucide.createIcons();
@@ -294,116 +291,70 @@
   <!-- ========= PÁGINA 4: DASHBOARD ADMIN ========= -->
   <!-- ============================================= -->
   <div id="page-dashboard" class="page">
-    <aside class="sidebar">
-      <div class="sidebar-header"><h3>Dashboard</h3></div>
-      <ul class="sidebar-nav">
-        <li><a href="#" class="nav-link active" data-target="section-services">Gestionar Servicios</a></li>
-        <li><a href="#" class="nav-link" data-target="section-users">Gestionar Usuarios</a></li>
-      </ul>
-      <div class="sidebar-footer">
-        <button onclick="showPage('page-home')" class="button button-secondary" style="width:100%; margin-bottom: 10px;">Ver Sitio Público</button>
-        <button id="logout-button" class="button button-danger" style="width:100%;">Cerrar Sesión (Exit)</button>
-      </div>
-    </aside>
-    <main class="main-content">
-      <!-- Sección servicios -->
-      <section id="section-services" class="dashboard-section active">
-        <div class="content-box">
-          <div class="content-header">
-            <h2>Gestión de Servicios</h2>
-            <button class="button button-success" onclick="openModal('add', 'service')">+ Agregar Servicio</button>
-          </div>
-          <table class="crud-table">
-            <thead>
-              <tr><th>ID</th><th>Nombre</th><th>Precio</th><th>Acciones</th></tr>
-            </thead>
-            <tbody id="services-table-body">
-              <tr>
-                <td>1</td><td>Desarrollo Web Corporativo</td><td>$1,200</td>
-                <td class="actions-cell">
-                  <button class="button-secondary" onclick="openModal('edit', 'service', this)">Editar</button>
-                  <button class="button-danger" onclick="deleteRow(this)">Eliminar</button>
-                </td>
-              </tr>
-              <tr>
-                <td>2</td><td>Desarrollo de App Móvil</td><td>$3,500</td>
-                <td class="actions-cell">
-                  <button class="button-secondary" onclick="openModal('edit', 'service', this)">Editar</button>
-                  <button class="button-danger" onclick="deleteRow(this)">Eliminar</button>
-                </td>
-              </tr>
-              <tr>
-                <td>3</td><td>Consultoría TI</td><td>$600</td>
-                <td class="actions-cell">
-                  <button class="button-secondary" onclick="openModal('edit', 'service', this)">Editar</button>
-                  <button class="button-danger" onclick="deleteRow(this)">Eliminar</button>
-                </td>
-              </tr>
-              <tr>
-                <td>4</td><td>Soporte Técnico 24/7</td><td>$300/mes</td>
-                <td class="actions-cell">
-                  <button class="button-secondary" onclick="openModal('edit', 'service', this)">Editar</button>
-                  <button class="button-danger" onclick="deleteRow(this)">Eliminar</button>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-      <!-- Sección usuarios -->
-      <section id="section-users" class="dashboard-section">
-        <div class="content-box">
-          <div class="content-header">
-            <h2>Gestión de Usuarios</h2>
-            <button class="button button-success" onclick="openModal('add', 'user')">+ Agregar Usuario</button>
-          </div>
-          <table class="crud-table">
-            <thead>
-              <tr><th>ID</th><th>Nombre</th><th>Email</th><th>Rol</th><th>Acciones</th></tr>
-            </thead>
-            <tbody id="users-table-body">
-              <tr>
-                <td>101</td><td>Carlos Rivera</td><td>c.r@email.com</td><td>Cliente</td>
-                <td class="actions-cell">
-                  <button class="button-secondary" onclick="openModal('edit', 'user', this)">Editar</button>
-                  <button class="button-danger" onclick="deleteRow(this)">Eliminar</button>
-                </td>
-              </tr>
-              <tr>
-                <td>102</td><td>Ana Gómez</td><td>a.g@email.com</td><td>Cliente</td>
-                <td class="actions-cell">
-                  <button class="button-secondary" onclick="openModal('edit', 'user', this)">Editar</button>
-                  <button class="button-danger" onclick="deleteRow(this)">Eliminar</button>
-                </td>
-              </tr>
-              <tr>
-                <td>001</td><td>Admin User</td><td>admin@tech.com</td><td>Admin</td>
-                <td class="actions-cell">
-                  <button class="button-secondary" onclick="openModal('edit', 'user', this)">Editar</button>
-                  <button class="button-danger" onclick="deleteRow(this)">Eliminar</button>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
-    </main>
+	<aside class="sidebar">
+		<div class="sidebar-header"><h3>Dashboard</h3></div>
+		<ul class="sidebar-nav">
+		<li><a href="#" class="nav-link active" data-target="section-services">Gestionar Servicios</a></li>
+		<li><a href="#" class="nav-link" data-target="section-users">Gestionar Usuarios</a></li>
+		</ul>
+		<div class="sidebar-footer">
+		<button onclick="showPage('page-home')" class="button button-secondary" style="width:100%; margin-bottom: 10px;">Ver Sitio Público</button>
+		<button id="logout-button" class="button button-danger" style="width:100%;">Cerrar Sesión (Exit)</button>
+		</div>
+	</aside>
+
+	<main class="main-content">
+		<!-- Sección servicios -->
+		<section id="section-services" class="dashboard-section active">
+		<div class="content-box">
+			<div class="content-header">
+			<h2>Gestión de Servicios</h2>
+			<button class="button button-success" onclick="openModal('add', 'service')">+ Agregar Servicio</button>
+			</div>
+			<table class="crud-table">
+			<thead>
+				<tr><th>ID</th><th>Nombre</th><th>Precio</th><th>Acciones</th></tr>
+			</thead>
+			<!-- 👇 Aquí quedará vacío para llenarse dinámicamente -->
+			<tbody id="services-table-body"></tbody>
+			</table>
+		</div>
+		</section>
+
+		<!-- Sección usuarios -->
+		<section id="section-users" class="dashboard-section">
+		<div class="content-box">
+			<div class="content-header">
+			<h2>Gestión de Usuarios</h2>
+			<button class="button button-success" onclick="openModal('add', 'user')">+ Agregar Usuario</button>
+			</div>
+			<table class="crud-table">
+			<thead>
+				<tr><th>ID</th><th>Nombre</th><th>Email</th><th>Rol</th><th>Acciones</th></tr>
+			</thead>
+			<!-- 👇 Aquí también quedará vacío -->
+			<tbody id="users-table-body"></tbody>
+			</table>
+		</div>
+		</section>
+	</main>
   </div>
 
+
   <!-- MODAL (POPUP) -->
-  <!-- <div class="modal-overlay" id="crud-modal"> -->
-    <!-- <div class="modal-content"> -->
-      <!-- <div class="modal-header"> -->
-        <!-- <h3 id="modal-title">Título del Modal</h3> -->
-        <!-- <button class="close-modal" onclick="closeModal()">&times;</button> -->
-      <!-- </div> -->
-      <!-- <div class="modal-body" id="modal-body"></div> -->
-      <!-- <div class="modal-footer"> -->
-        <!-- <button class="button button-secondary" onclick="closeModal()">Cancelar</button> -->
-        <!-- <button class="button button-primary" id="modal-save-btn">Guardar Cambios</button> -->
-      <!-- </div> -->
-    <!-- </div> -->
-  <!-- </div> -->
+  <div class="modal-overlay" id="crud-modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modal-title">Título del Modal</h3>
+        <button class="close-modal" onclick="closeModal()">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-footer">
+        <button class="button button-secondary" onclick="closeModal()">Cancelar</button>
+        <button class="button button-primary" id="modal-save-btn">Guardar Cambios</button>
+      </div>
+    </div>
+  </div>
 
   <!-- Enlace al JS externo -->
   <script src="script.js"></script>

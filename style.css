@@ -289,13 +289,20 @@ body {
 
 /* ===== Modal ===== */
 .modal-overlay {
-  display: none;
+  display: none; /* 🔹 Oculto por defecto */
   position: fixed;
   inset: 0;
   background: rgba(0,0,0,0.6);
-  display: flex;
   justify-content: center;
   align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 999;
+}
+
+.modal-overlay.active {
+  display: flex;
+  opacity: 1;
 }
 
 .modal-content {

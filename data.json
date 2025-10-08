@@ -1,0 +1,48 @@
+{
+  "services": [
+    {
+      "id": 1,
+      "name": "Desarrollo Web Corporativo",
+      "description": "Sitios web profesionales adaptables a cualquier dispositivo.",
+      "price": "$1,200 USD"
+    },
+    {
+      "id": 2,
+      "name": "Aplicaciones Móviles",
+      "description": "Aplicaciones nativas y multiplataforma con diseño moderno.",
+      "price": "$3,500 USD"
+    },
+    {
+      "id": 3,
+      "name": "Mantenimiento de Software",
+      "description": "Soporte técnico, actualizaciones y optimización de sistemas.",
+      "price": "$800 USD"
+    },
+     {
+      "id": 4,
+      "name": "Consultiría TI",
+      "description": "Te asesoramos en la implementación de soluciones tecnológicas estratégicas.",
+      "price": "$600 USD"
+    }
+  ],
+  "users": [
+    {
+      "id": 101,
+      "name": "Administrador Principal",
+      "email": "admin@techsolutions.com",
+      "role": "Administrador"
+    },
+     {
+      "id": 102,
+      "name": "Consulta",
+      "email": "consulta@techsolutions.com",
+      "role": "Consulta"
+    },
+     {
+      "id": 103,
+      "name": "Edición",
+      "email": "edicion@techsolutions.com",
+      "role": "Edición"
+    }
+  ]
+}
